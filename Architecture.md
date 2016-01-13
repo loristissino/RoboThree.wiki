@@ -1,5 +1,3 @@
-# Architecture
-
 Basically, there is a world where robots can move. The world is represented
 and managed by a Three.js web application, with an underlying Physi.js 
 physics simulation engine.
@@ -7,7 +5,7 @@ physics simulation engine.
 Outside, there are some robots' managers, and each of them manages one or more
 robots.
 
-At each frame, the world makes an HTTP post request to each of the managers, 
+When updating a frame, the world makes an HTTP post request to each of the managers, 
 which is implemented as a Node.js command line application.
 
 In this request, the world sends a JSON-formatted array of data containing
