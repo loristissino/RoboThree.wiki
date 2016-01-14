@@ -16,9 +16,7 @@ or
 
 ## Processor
 
-The 3D rendering is managed by Three.js using WebGL and should not impact very much on your computer's main processor(s).
-
-But the physics simulation layer is done through a web worker run by your processors.
+The 3D rendering is managed by Three.js using WebGL and should not impact very much on your computer's main processor. But the physics simulation layer does.
 
 If you see that the performance is not very good, you might try to use more than one core when you open your browser.
 On GNU/Linux, you can use the `taskset` command (thanks to Robydeb for the hint). For instance:
@@ -35,6 +33,9 @@ or
 
 See [How to run program or process on specific CPU cores on Linux](http://xmodulo.com/run-program-process-specific-cpu-cores-linux.html) for further details.
 
+## Textures
+
+Images used as textures should have a width and height power of 2. It's better to keep the size of the floor image small enough, expecially if you want to use the virtual pen of the robot to draw on it. Redrawing the floor from the canvas is quite expensive, so it's better to keep the image small (256x256 or 512x512 is ok for most uses).
 
 
 
