@@ -6,7 +6,7 @@ There are three main directories:
 * `servers` (containing the code of the robots' managers and the code for the behaviors of robots);
 * `user-agents` (containing the code that should be read by a browser, like the simulation environment, the simulated infrared remote controls, etc.).
 
-The application is meant to be a playground. This is why there is a separate directory, `examples`, containing configuration files, robots' sample behaviors and representations, etc. The `examples` directory contains two subdirectories, `servers` and `user-agents`, having the same structure of the main ones.
+The application is meant to be a playground. This is why there is a separate directory, `examples`, containing configuration files, robots' sample behaviors and representations, etc. The `examples` directory contains three subdirectories, `programs`, `servers` and `user-agents`, having the same structure of the main ones.
 
 In order to let you play with the code and run your own experiments without risking of having your code
 overwritten with git updates, copy the examples to the main directories, following the directory structure.
