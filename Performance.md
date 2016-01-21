@@ -37,6 +37,6 @@ See [How to run program or process on specific CPU cores on Linux](http://xmodul
 
 Images used as textures should have a width and height power of 2. It's better to keep the size of the floor image small enough, expecially if you want to use the virtual pen of the robot to draw on it. Redrawing the floor from the canvas is quite expensive, so it's better to keep the image small (256x256 or 512x512 is ok for most uses).
 
+## Graphic card problems
 
-
-
+In case of problems with the graphic card, try setting the property "shadow" to false in the _defaults.js_ settings file.

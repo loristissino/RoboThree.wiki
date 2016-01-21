@@ -1,7 +1,8 @@
 ## Files
 
-There are two main directories:
+There are three main directories:
 
+* `programs` (for simple CLI programs with a high-level interface);
 * `servers` (containing the code of the robots' managers and the code for the behaviors of robots);
 * `user-agents` (containing the code that should be read by a browser, like the simulation environment, the simulated infrared remote controls, etc.).
 
@@ -21,53 +22,61 @@ You can get the whole job easily done with:
 
 You should get something like this:
 
-    servers/
-    └── node
-        ├── behaviors
-        │   ├── node_modules
-        │   │   └── HC-SR04.js
-        │   └── ThreeWheelDistanceSensingRobotBehavior.js
-        ├── managers
-        │   ├── node_modules
-        │   │   └── EspruinoSimulator.js
-        │   └── simplemanager.js
-        └── virtualizers
-            ├── node_modules
-            └── ThreeWheelDistanceSensingRobotVirtualizer.js
-    user-agents/
-    ├── remote-controls
-    │   ├── codes
-    │   │   └── nexPRO.json
-    │   ├── infrared.html
-    │   ├── jquery-2.1.4.min.js
-    │   └── parseUri.js
-    └── world
-        ├── assets
-        │   └── textures
-        │       ├── general
-        │       │   ├── floor-wood.jpg
-        │       │   └── floor-wood-256.png
-        │       └── robot
-        │           └── wheel.png
-        ├── config
-        │   ├── defaults.js
-        │   └── gui.js
-        ├── libs
-        │   ├── robothree
-        │   │   └── robothree.js
-        │   └── vendor
-        │       ├── ammo.js
-        │       ├── chroma.js
-        │       ├── dat.gui.js
-        │       ├── jquery-2.1.4.min.js
-        │       ├── physi.js
-        │       ├── physijs_worker.js
-        │       ├── stats.min.js
-        │       ├── ThreeBSP.js
-        │       └── three.min.js
-        ├── representations
-        │   └── ThreeWheelDistanceSensingRobotRepresentation.js
-        └── world.html
+    .
+    ├── contributors.txt
+    ...
+    ├── programs
+    │   ├── dashed_line.js
+    │   └── node_modules
+    │       └── RobotCommander.js
+    ├── README.md
+    ├── servers
+    │   └── node
+    │       ├── behaviors
+    │       │   ├── node_modules
+    │       │   │   └── HC-SR04.js
+    │       │   └── ThreeWheelDistanceSensingRobotBehavior.js
+    │       ├── managers
+    │       │   ├── node_modules
+    │       │   │   └── EspruinoSimulator.js
+    │       │   └── simplemanager.js
+    │       └── virtualizers
+    │           ├── node_modules
+    │           └── ThreeWheelDistanceSensingRobotVirtualizer.js
+    └── user-agents
+        ├── remote-controls
+        │   ├── codes
+        │   │   └── nexPRO.json
+        │   ├── infrared.html
+        │   ├── jquery-2.1.4.min.js
+        │   └── parseUri.js
+        └── world
+            ├── assets
+            │   └── textures
+            │       ├── general
+            │       │   ├── floor-wood-256.png
+            │       │   └── floor-wood.jpg
+            │       └── robot
+            │           └── wheel.png
+            ├── config
+            │   ├── defaults.js
+            │   └── gui.js
+            ├── libs
+            │   ├── robothree
+            │   │   └── robothree.js
+            │   └── vendor
+            │       ├── ammo.js
+            │       ├── chroma.js
+            │       ├── dat.gui.js
+            │       ├── jquery-2.1.4.min.js
+            │       ├── physi.js
+            │       ├── physijs_worker.js
+            │       ├── stats.min.js
+            │       ├── ThreeBSP.js
+            │       └── three.min.js
+            ├── representations
+            │   └── ThreeWheelDistanceSensingRobotRepresentation.js
+            └── world.html
 
 The file `world/config/defaults.js` is the place where you can tweak the main configuration of the simulation environment. Edit it at will, but pay attention to IP addresses and port numbers in order to let them match your servers.
 
