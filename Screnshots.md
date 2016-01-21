@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/wiki/loristissino/RoboThree/images/robot_painting_dashed_lines.png|alt=two robots]]
+[[https://raw.githubusercontent.com/wiki/loristissino/RoboThree/images/two_robots_sonars_remotecontrols.png]]
 
 Two robots with their sonars activated, and the simulated infrared remote controls.
 
