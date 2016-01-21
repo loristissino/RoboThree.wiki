@@ -84,9 +84,9 @@ The file `world/config/defaults.js` is the place where you can tweak the main co
 
 You will need a working version of *node* and *npm*. Follow the instructions for your OS at [nodejs.org](https://nodejs.org/en/). If you use a GNU/Linux distribution, chances are that you already have a packaged version of *node*.
 
-To run the servers, you will need the `request` module, that you can obtain by typing
+To run the servers, you will need the `extend` module, that you can obtain by typing
 
-    npm install request -g
+    npm install extend -g
 
 (you might need to prepend this command with `sudo`).
 
