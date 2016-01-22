@@ -6,7 +6,7 @@ There are three main directories:
 * `servers` (containing the code of the robots' managers and the code for the behaviors of robots);
 * `user-agents` (containing the code that should be read by a browser, like the simulation environment, the simulated infrared remote controls, etc.).
 
-The application is meant to be a playground. This is why there is a separate directory, `examples`, containing configuration files, robots' sample behaviors and representations, etc. The `examples` directory contains two subdirectories, `servers` and `user-agents`, having the same structure of the main ones.
+The application is meant to be a playground. This is why there is a separate directory, `examples`, containing configuration files, robots' sample behaviors and representations, etc. The `examples` directory contains three subdirectories, `programs`, `servers` and `user-agents`, having the same structure of the main ones.
 
 In order to let you play with the code and run your own experiments without risking of having your code
 overwritten with git updates, copy the examples to the main directories, following the directory structure.
@@ -86,9 +86,9 @@ The file `world/config/defaults.js` is the place where you can tweak the main co
 
 You will need a working version of *node* and *npm*. Follow the instructions for your OS at [nodejs.org](https://nodejs.org/en/). If you use a GNU/Linux distribution, chances are that you already have a packaged version of *node*.
 
-To run the servers, you will need the `request` module, that you can obtain by typing
+To run the servers, you will need the `extend` module, that you can obtain by typing
 
-    npm install request -g
+    npm install extend -g
 
 (you might need to prepend this command with `sudo`).
 
