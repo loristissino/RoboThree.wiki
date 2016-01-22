@@ -12,13 +12,15 @@ In order to let you play with the code and run your own experiments without risk
 overwritten with git updates, copy the examples to the main directories, following the directory structure.
 The simulated infrared remote controls need their own jQuery script and you should copy it from the directory `user-agents/world/libs/vendor/`.
 
-You can get the whole job easily done with:
+On Linux (with bash), you can get the whole job easily done with:
 
     cd examples
     for file in $(find . -type f); do cp -v  "$file" "../$file"; done
     cd ..
     cp -v user-agents/world/libs/vendor/jquery-2.1.4.min.js user-agents/remote-controls/
     
+
+On Windows, use a bash like the one provided by [Git for Windows](https://git-for-windows.github.io/) or copy the files manually.
 
 You should get something like this:
 
@@ -90,6 +92,8 @@ To run the servers, you will need the `request` module, that you can obtain by t
 
 (you might need to prepend this command with `sudo`).
 
+On Windows, you'll need to setup the NODE_PATH environment variable, or to use the `npm link` command to link the global-installed modules to the `node_modules` directories under `managers` and `virtualizers`.
+
 Go to the `servers/node/managers` and run the following command:
 
     node simplemanager.js
@@ -106,8 +110,9 @@ You can use a different port, just adding the number as first parameter:
 
 ## Opening the simulation
 
-The files of the directory `user-agents` must be served by a webserver. If you have one, configure it so that it offers the files. Otherwise, you can use a light webserver like [https://www.npmjs.com/package/http-server](node http-server). For instance, run
+The files of the directory `user-agents` must be served by a webserver. If you have one, configure it so that it offers the files. Otherwise, you can use a light webserver like [node http-server](https://www.npmjs.com/package/http-server). For instance, run
 
+    npm install http-server -g   # only the first time
     cd user-agents
     http-server
 
