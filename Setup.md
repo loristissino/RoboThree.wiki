@@ -37,6 +37,7 @@ You should get something like this:
     │       ├── behaviors
     │       │   ├── node_modules
     │       │   │   └── HC-SR04.js
+    │       │   │   └── IRReceiver.js
     │       │   └── ThreeWheelDistanceSensingRobotBehavior.js
     │       ├── managers
     │       │   ├── node_modules
@@ -82,7 +83,7 @@ You should get something like this:
 
 The file `world/config/defaults.js` is the place where you can tweak the main configuration of the simulation environment. Edit it at will, but pay attention to IP addresses and port numbers in order to let them match your servers.
 
-## Running the robot's managers
+## Running the _robots' managers_
 
 You will need a working version of *node* and *npm*. Follow the instructions for your OS at [nodejs.org](https://nodejs.org/en/). If you use a GNU/Linux distribution, chances are that you already have a packaged version of *node*.
 
