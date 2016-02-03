@@ -97,7 +97,8 @@ like this:
     │   ├── ThreeWheelDistanceSensingRobotBehavior.js
     │   └── ThreeWheelDistanceSensingRobotBehavior.min.js
     ├── projects
-    │   └── myFirstProject.js
+    │   ├── myFirstProject.js
+    │   └── mySecondProject.js
     ├── snippets
     │   └── terminalsnippets.txt
     ├── testing
