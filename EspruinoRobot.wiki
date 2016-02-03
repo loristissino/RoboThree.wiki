@@ -1,5 +1,3 @@
-## The simulated robot
-
 The robot that was actually built as a source of inspiration is a 
 three-wheeled one, with three HC-SR04 sonars, a buzzer and an infrared
 reader. Two wheels are controlled by a BB-L298 motor driver. 
@@ -10,37 +8,21 @@ The connections are as follows:
     Pin          Device
     ----         -----------------
     B3           Infrared
-
     B6           Buzzer
-
     C0           Left Sonar, echo
-
     C1           Left Sonar, trigger
-
     C2           Front Sonar, echo
-
     C3           Front Sonar, trigger
-
     A15          LED 3, Blue
-
     A14          LED 2, Green
-
     A13          LED 1, Red
-
     C5           Right Sonar, echo
-
     C4           Right Sonar, trigger
-
     A2           Motor Shield B, enable
-
     A3           Motor Shield B, IN 1
-
     A4           Motor Shield B, IN 2
-
     A5           Motor Shield A, IN 1
-
     A6           Motor Shield A, IN 2
-
     A7           Motor Shield A, enable
     ----------------------------------------
 
@@ -54,6 +36,7 @@ its [behavior](https://github.com/loristissino/RoboThree/blob/master/examples/se
 The last line of the code reads
 
     module.exports = ThreeWheelDistanceSensingRobotBehavior;
+    
     
 because this file is meant to be used as a module.
 
@@ -97,6 +80,7 @@ you can modify your project like this:
 When it is loaded, just type
 
     save();
+    
     
 at the console.
 
