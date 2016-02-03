@@ -1,3 +1,5 @@
+## The Reference Robot
+
 The robot that was actually built as a source of inspiration is a 
 three-wheeled one, with three HC-SR04 sonars, a buzzer and an infrared
 reader. Two wheels are controlled by a BB-L298 motor driver. 
@@ -28,7 +30,13 @@ The connections are as follows:
 
 [[https://raw.githubusercontent.com/wiki/loristissino/RoboThree/images/three_wheeled_robot.png|alt=real robot]]
 
+_The robot actually built._
+
 [[https://raw.githubusercontent.com/wiki/loristissino/RoboThree/images/three_wheeled_robot_representation.png|alt=represented robot]]
+
+_The robot as simulated in the virtual environment._
+
+## Code Use
 
 To actually work with the robot, you can use the code of the file of
 its [behavior](https://github.com/loristissino/RoboThree/blob/master/examples/servers/node/behaviors/ThreeWheelDistanceSensingRobotBehavior.js).
@@ -47,8 +55,11 @@ If you use Espruino's Web IDE, you can start a project in which your code is as 
     var ir = require("IRReceiver");
     var ThreeWheelDistanceSensingRobotBehavior = require("ThreeWheelDistanceSensingRobotBehavior");
     var r = new ThreeWheelDistanceSensingRobotBehavior();
-    r.setup();
-    r.beep();
+    
+    r
+    .setup()
+    .beep()
+    ;
 
 The file `ThreeWheelDistanceSensingRobotBehavior.js` should be placed in the `modules` directory of your project.
 
@@ -73,8 +84,10 @@ you can modify your project like this:
     var ThreeWheelDistanceSensingRobotBehavior = require("ThreeWheelDistanceSensingRobotBehavior");
     var r = new ThreeWheelDistanceSensingRobotBehavior();
     E.on('init', function {
-        r.setup();
-        r.beep();
+        r
+        .setup()
+        .beep()
+        ;
     };
     
 When it is loaded, just type
