@@ -52,7 +52,7 @@ If you use Espruino's Web IDE, you can start a project in which your code is as 
 
 The file `ThreeWheelDistanceSensingRobotBehavior.js` should be placed in the `modules` directory of your project.
 
-    myfirstEspruinoProject/
+    myEspruinoProjects/
     ├── binary
     ├── firmware
     ├── modules
@@ -90,7 +90,7 @@ and create an optimized version of the behavior's code, using tools like
 the optimized code into the `modules` directory with a `min.js` extension,
 like this:
 
-    myfirstEspruinoProject/
+    myEspruinoProjects/
     ├── binary
     ├── firmware
     ├── modules
