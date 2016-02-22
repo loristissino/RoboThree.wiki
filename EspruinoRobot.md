@@ -39,11 +39,11 @@ _The robot as simulated in the virtual environment._
 ## Code Use
 
 To actually work with the robot, you can use the code of the file of
-its [behavior](https://github.com/loristissino/RoboThree/blob/master/examples/servers/node/behaviors/ThreeWheelDistanceSensingRobotBehavior.js).
+its [application controller](https://github.com/loristissino/RoboThree/blob/master/examples/servers/node/controllers/ThreeWheelDistanceSensingRobotController.js).
 
 The last line of the code reads
 
-    module.exports = ThreeWheelDistanceSensingRobotBehavior;
+    module.exports = ThreeWheelDistanceSensingRobotController;
     
     
 because this file is meant to be used as a module.
@@ -53,21 +53,21 @@ If you use Espruino's Web IDE, you can start a project in which your code is as 
     // file myFirstProject.js
     var hcsr04 = require("HC-SR04");
     var ir = require("IRReceiver");
-    var ThreeWheelDistanceSensingRobotBehavior = require("ThreeWheelDistanceSensingRobotBehavior");
-    var r = new ThreeWheelDistanceSensingRobotBehavior();
+    var ThreeWheelDistanceSensingRobotController = require("ThreeWheelDistanceSensingRobotContoller");
+    var r = new ThreeWheelDistanceSensingRobotController();
     
     r
     .setup()
     .beep()
     ;
 
-The file `ThreeWheelDistanceSensingRobotBehavior.js` should be placed in the `modules` directory of your project.
+The file `ThreeWheelDistanceSensingRobotController.js` should be placed in the `modules` directory of your project.
 
     myEspruinoProjects/
     ├── binary
     ├── firmware
     ├── modules
-    │   └── ThreeWheelDistanceSensingRobotBehavior.js
+    │   └── ThreeWheelDistanceSensingRobotController.js
     ├── projects
     │   └── myFirstProject.js
     ├── snippets
@@ -81,8 +81,8 @@ you can modify your project like this:
     // file mySecondProject.js
     var hcsr04 = require("HC-SR04");
     var ir = require("IRReceiver");
-    var ThreeWheelDistanceSensingRobotBehavior = require("ThreeWheelDistanceSensingRobotBehavior");
-    var r = new ThreeWheelDistanceSensingRobotBehavior();
+    var ThreeWheelDistanceSensingRobotController = require("ThreeWheelDistanceSensingRobotController");
+    var r = new ThreeWheelDistanceSensingRobotController();
     E.on('init', function {
         r
         .setup()
@@ -98,7 +98,7 @@ When it is loaded, just type
 at the console.
 
 If your flash memory is not big enough to store the program, you can try
-and create an optimized version of the behavior's code, using tools like 
+and create an optimized version of the controller's code, using tools like 
 [Google Closure Compiler](https://closure-compiler.appspot.com/home). Put
 the optimized code into the `modules` directory with a `min.js` extension,
 like this:
@@ -107,8 +107,8 @@ like this:
     ├── binary
     ├── firmware
     ├── modules
-    │   ├── ThreeWheelDistanceSensingRobotBehavior.js
-    │   └── ThreeWheelDistanceSensingRobotBehavior.min.js
+    │   ├── ThreeWheelDistanceSensingRobotController.js
+    │   └── ThreeWheelDistanceSensingRobotController.min.js
     ├── projects
     │   ├── myFirstProject.js
     │   └── mySecondProject.js

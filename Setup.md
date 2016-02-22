@@ -3,10 +3,10 @@
 There are three main directories:
 
 * `programs` (for simple CLI programs with a high-level interface);
-* `servers` (containing the code of the robots' managers and the code for the behaviors of robots);
+* `servers` (containing the code of the robots' managers and the code for the behaviors of robots, aka application controllers);
 * `user-agents` (containing the code that should be read by a browser, like the simulation environment, the simulated infrared remote controls, etc.).
 
-The application is meant to be a playground. This is why there is a separate directory, `examples`, containing configuration files, robots' sample behaviors and representations, etc. The `examples` directory contains three subdirectories, `programs`, `servers` and `user-agents`, having the same structure of the main ones.
+The application is meant to be a playground. This is why there is a separate directory, `examples`, containing configuration files, robots' sample behaviors (application controllers) and representations, etc. The `examples` directory contains three subdirectories, `programs`, `servers` and `user-agents`, having the same structure of the main ones.
 
 In order to let you play with the code and run your own experiments without risking of having your code
 overwritten with git updates, copy the examples to the main directories, following the directory structure.
@@ -34,11 +34,11 @@ You should get something like this:
     ├── README.md
     ├── servers
     │   └── node
-    │       ├── behaviors
+    │       ├── controllers
     │       │   ├── node_modules
     │       │   │   └── HC-SR04.js
     │       │   │   └── IRReceiver.js
-    │       │   └── ThreeWheelDistanceSensingRobotBehavior.js
+    │       │   └── ThreeWheelDistanceSensingRobotController.js
     │       ├── managers
     │       │   ├── node_modules
     │       │   │   └── EspruinoSimulator.js

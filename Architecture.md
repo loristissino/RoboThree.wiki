@@ -11,7 +11,7 @@ which is implemented as a Node.js command line application.
 In this request, the world sends a JSON-formatted array of data containing
 information needed by the managed robots, and the manager sends a 
 JSON-formatted array of data containing information needed to implement
-the required behaviors.
+the required behaviors (application controllers).
 
 ## World
 
@@ -26,17 +26,17 @@ You can enable and disable the simulation at your will.
 
 ## Robots
 
-Robots have a _representation_ (how they look like and behave in the simulated world) and a _behavior_ (how they are programmed to behave, how they react to commands, etc.).
+Robots have a _representation_ (how they look like and behave in the simulated world) and an _application controller_ (how they are programmed to behave, how they react to commands, etc.).
 
 The representation code is in the `world/representations` directory. Basically, in an object-oriented fashion, a robot contains methods to build its structure (_addBody_, _addWheels_, etc.) and a way to update its status (move/stop the wheels, switch the leds on and off, etc.).
 
-The behavior code is in the `servers/node/behaviors` directory. As the name tells, the code says how to behave. For instance, when the robot receives a certain signal through the infrared remote control, it should start blinking a led, or activate the wheels.
+The application controller code is in the `servers/node/controllers` directory. The code says how the robot is set up, and how it must behave. For instance, when the robot receives a certain signal through the infrared remote control, it should start blinking a led, or activate the wheels.
 
-The code of the behavior is meant to be compatible with the [Espruino board](http://www.espruino.com/Reference). There is a compatibility layer in the files under the `servers/node/virtualizers` directory. This layer assures that the input and output that would happen in real conditions (like the distance sensed by the sonars, or the status of the pins associated with the leds) can be managed by the simulation environment.
+The code of the application controller is meant to be compatible with the [Espruino board](http://www.espruino.com/Reference). There is a compatibility layer in the files under the `servers/node/virtualizers` directory. This layer assures that the input and output that would happen in real conditions (like the distance sensed by the sonars, or the status of the pins associated with the leds) can be managed by the simulation environment.
 
 ## Managers
 
-Robots managers have the responsibility to collect the information coming from the world (an HTTP post for each frame), pass the relevant piece of information to the single robot's behavior, get the processed output and pass it back to the world.
+Robots managers have the responsibility to collect the information coming from the world (an HTTP post for each frame), pass the relevant piece of information to the single robot's application controller, get the processed output and pass it back to the world.
 
 ## Simulated Infrared Remote Controls
 
