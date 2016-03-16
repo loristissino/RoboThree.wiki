@@ -93,8 +93,6 @@ To run the servers, you will need the `extend` module, that you can obtain by ty
 
 (you might need to prepend this command with `sudo`).
 
-On Windows, you'll need to setup the NODE_PATH environment variable, or to use the `npm link` command to link the global-installed modules to the `node_modules` directories under `managers` and `virtualizers`.
-
 Go to the `servers/node/managers` and run the following command:
 
     node simplemanager.js
@@ -104,6 +102,8 @@ You should get an output like:
     Activated robot: «green»
     Activated robot: «red»
     Listening on port 9080
+
+If you get an error that reads "Cannot find module 'extend'", you'll need to setup the NODE_PATH environment variable, or to use the `npm link` command to link the global-installed modules to the `node_modules` directories under `managers` and `virtualizers`.
 
 You can use a different port, just adding the number as first parameter:
 
