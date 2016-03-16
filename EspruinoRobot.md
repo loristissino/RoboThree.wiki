@@ -83,7 +83,7 @@ you can modify your project like this:
     var ir = require("IRReceiver");
     var ThreeWheelDistanceSensingRobotController = require("ThreeWheelDistanceSensingRobotController");
     var r = new ThreeWheelDistanceSensingRobotController();
-    E.on('init', function {
+    E.on('init', function() {
         r
         .setup()
         .beep()
