@@ -1,4 +1,4 @@
-Here's a visual description of the communications between the main components of the simulation environment.
+Here's a visual description of the communications between the main components of the simulation environment (the images are generated using [Jumly](http://jumly.tmtk.net/)).
 
 ## Basic schema
 
