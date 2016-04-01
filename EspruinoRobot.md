@@ -119,3 +119,21 @@ like this:
 
 If this fails, remove some unused functions to save space.
 
+## Simulation and real work
+
+The simulation environment provided by *RoboThree* is good for exercises
+and experiments, but quite different from the real things you can do 
+with a real robot equipped with an Espruino board.
+
+First, wheels rotate much faster in the real world: I tried to slow them
+down a bit, but at the minimum speed the robot moves faster than the 
+simulated one.
+
+Second, the robot I built uses motors that do not have the same behavior,
+and this makes it difficult to get the robot going straight forward or 
+straight backward.
+
+Third, sonars do not "read" values precisely like the simulated ones.
+
+Please keep in mind that *RoboThree* is a simulation environment, not a
+prototyping one.

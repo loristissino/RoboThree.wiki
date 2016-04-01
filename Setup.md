@@ -85,7 +85,7 @@ The file `world/config/defaults.js` is the place where you can tweak the main co
 
 ## Running the _robots' managers_
 
-You will need a working version of *node* and *npm*. Follow the instructions for your OS at [nodejs.org](https://nodejs.org/en/). If you use a GNU/Linux distribution, chances are that you already have a packaged version of *node*.
+You will need a working version of *node* and *npm*. Follow the instructions for your OS at [nodejs.org](https://nodejs.org/en/). If you use a GNU/Linux distribution, chances are that you already have a packaged version of *node* (the packages involved could be *nodejs* and *nodejs-legacy*, but check the documentation for your distribution and OS version).
 
 To run the servers, you will need the `extend` module, that you can obtain by typing
 
@@ -103,7 +103,8 @@ You should get an output like:
     Activated robot: «red»
     Listening on port 9080
 
-If you get an error that reads "Cannot find module 'extend'", you'll need to setup the NODE_PATH environment variable, or to use the `npm link` command to link the global-installed modules to the `node_modules` directories under `managers` and `virtualizers`.
+If you get an error that reads "Cannot find module 'extend'", you'll need to setup the NODE_PATH environment variable
+(something like `export NODE_PATH=/usr/local/lib/node_modules` or `export NODE_PATH=/usr/lib/node_modules`, depending on how you installed *node*), or to use the `npm link` command to link the global-installed modules to the `node_modules` directories under `managers` and `virtualizers`.
 
 You can use a different port, just adding the number as first parameter:
 
